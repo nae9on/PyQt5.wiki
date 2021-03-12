@@ -35,6 +35,7 @@ Steps:
 2. Program: `C:\ProgramData\Anaconda3\python.exe`
 3. Arguments: `-m PyQt5.uic.pyuic -x sample.ui -o sample.py`
 4. Working directory: `D:\pyqt5_tutorials`
+
 Launch Tools->External Tools->Pyuic
 
 [Reference](https://www.programmersought.com/article/4742684990/)
