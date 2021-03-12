@@ -31,7 +31,7 @@ Successfully installed pyqt5-5.15.2 pyqt5-plugins-5.15.2.2.0.1 pyqt5-tools-5.15.
 
 Run Python UI Compiler 5 (pyuic5 ) as follows:
 ```bash
-pyuic5 -x main.ui -o main.py
+-m PyQt5.uic.pyuic -x main_ui.ui -o main_ui.py
 ```
 Note:
 1. -x is to generate extra code to test and display the class
