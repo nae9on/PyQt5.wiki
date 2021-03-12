@@ -18,14 +18,23 @@ Successfully installed pyqt5-5.15.2 pyqt5-plugins-5.15.2.2.0.1 pyqt5-tools-5.15.
 ```
 
 # Using Qt Designer
-In Qt Designer, after making a UI for preview do
+### How to see the UI preview In Qt Designer?
 `Ctrl + R`
 
-Convert Qt's ui file to py file in terminal by doing
+### How to convert Qt's .ui file to .py file in terminal
 
 ```bash
 pyuic5 -x main.ui -o main.py
 ```
 
-[Convert Qt's ui file to py file (Pycharm)](https://www.programmersought.com/article/4742684990/)
+### How to convert Qt's .ui file to .py file from within PyCharm
+
+Steps to create Pyuic (choose any name you want) tool in External Tools
+1. Name: `Pyuic`
+2. Program: `C:\ProgramData\Anaconda3\python.exe`
+3. Arguments: `-m PyQt5.uic.pyuic -x sample.ui -o sample.py`
+4. Working directory: `D:\pyqt5_tutorials`
+Launch Tools->External Tools->Pyuic
+
+[Reference](https://www.programmersought.com/article/4742684990/)
 
