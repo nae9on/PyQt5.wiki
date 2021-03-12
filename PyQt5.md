@@ -1,3 +1,7 @@
+# Table of contents
+
+1. [Installing PyQt5](#installing-pyqt5)
+ 
 # Installing PyQt5
 https://pypi.org/project/pyqt5-tools/
 
