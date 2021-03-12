@@ -44,6 +44,8 @@ Qt Designer -> Form -> View Python Code
 
 ### From within PyCharm
 
+[Reference](https://www.programmersought.com/article/4742684990/)
+
 Create Pyuic (choose any name you want) tool in External Tools. 
 
 Steps:
@@ -53,8 +55,6 @@ Steps:
 4. Working directory: `D:\pyqt5_tutorials`
 
 Launch Tools->External Tools->Pyuic
-
-[Reference](https://www.programmersought.com/article/4742684990/)
 
 ## Qt Designer tips
 
