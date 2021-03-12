@@ -1,12 +1,18 @@
 # Table of contents
 
-1. [Installing PyQt5](#installing-pyqt5)
-2. [Using Qt Designer](#using-qt-designer)
+1. [References](#references)
+2. [Installing PyQt5](#installing-pyqt5)
+3. [Using Qt Designer](#using-qt-designer)
+
+
+# References
+[QtDesigner and PyQt5: The right and wrong way to use them together](https://www.youtube.com/watch?v=XXPNpdaK9WA)
+
  
 # Installing PyQt5
 https://pypi.org/project/pyqt5-tools/
 
-Open Anaconda Prompt (run as administrator if needed) and run
+Open Anaconda prompt (run as administrator if needed) and run
 ```bash
 pip install pyqt5-tools
 ```
@@ -18,16 +24,26 @@ Successfully installed pyqt5-5.15.2 pyqt5-plugins-5.15.2.2.0.1 pyqt5-tools-5.15.
 ```
 
 # Using Qt Designer
-### How to see the UI preview In Qt Designer?
-`Ctrl + R`
 
-### How to convert Qt Designer's .ui file to .py file in terminal
+## How to convert Qt Designer's .ui file to .py file
 
+### Using terminal
+
+Run Python UI Compiler 5 (pyuic5 ) as follows:
 ```bash
 pyuic5 -x main.ui -o main.py
 ```
+Note:
+1. -x is to generate extra code to test and display the class
+2. -o to write generated code to file instead of stdout
+3. --help to see explanation of other flags
 
-### How to convert Qt Designer's .ui file to .py file from within PyCharm
+### From within QT Designer
+
+Qt Designer -> Form -> View Python Code
+
+### From within PyCharm
+
 Create Pyuic (choose any name you want) tool in External Tools. 
 
 Steps:
@@ -40,3 +56,6 @@ Launch Tools->External Tools->Pyuic
 
 [Reference](https://www.programmersought.com/article/4742684990/)
 
+## Qt Designer tips
+
+1. To preview UI in Qt Designer do `Ctrl + R`
