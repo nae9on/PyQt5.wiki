@@ -1,1 +1,1 @@
-[PyQt5 Tips and Tricks](pyqt5-tips-and-tricks)
+[PyQt5](pyqt5)
