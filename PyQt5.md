@@ -28,8 +28,9 @@ pyuic5 -x main.ui -o main.py
 ```
 
 ### How to convert Qt Designer's .ui file to .py file from within PyCharm
+Create Pyuic (choose any name you want) tool in External Tools. 
 
-Steps to create Pyuic (choose any name you want) tool in External Tools
+Steps:
 1. Name: `Pyuic`
 2. Program: `C:\ProgramData\Anaconda3\python.exe`
 3. Arguments: `-m PyQt5.uic.pyuic -x sample.ui -o sample.py`
