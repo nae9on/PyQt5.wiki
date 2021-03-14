@@ -31,7 +31,7 @@ Successfully installed pyqt5-5.15.2 pyqt5-plugins-5.15.2.2.0.1 pyqt5-tools-5.15.
 
 Run Python UI Compiler 5 (pyuic5 ) as follows:
 ```bash
--m PyQt5.uic.pyuic -x main_ui.ui -o main_ui.py
+pyuic5 -o main_ui.py main_ui.ui
 ```
 Note:
 1. -x is to generate extra code to test and display the class
@@ -51,7 +51,7 @@ Create Pyuic (choose any name you want) tool in External Tools.
 Steps:
 1. Name: `Pyuic`
 2. Program: `C:\ProgramData\Anaconda3\python.exe`
-3. Arguments: `-m PyQt5.uic.pyuic -x sample.ui -o sample.py`
+3. Arguments: `-m PyQt5.uic.pyuic -o .\DualImageViewer\main_ui.py .\DualImageViewer\main_ui.ui`
 4. Working directory: `D:\pyqt5_tutorials`
 
 Launch Tools->External Tools->Pyuic
