@@ -11,6 +11,20 @@
 
 
 
+# Qt and PySimpleGUI comparison
+
+1. Qt and PySimpleGUI are both great tools with their own strengths ([some general comparison](https://www.slant.co/versus/22768/28865/~pyqt_vs_pysimplegui)).
+2. **Due to the following advantages of Qt over PySimpleGUI, Qt was chosen to build the GUI framework** 
+
+| [Qt](https://www.qt.io/)                                     | [PySimpleGUI](https://pysimplegui.readthedocs.io/en/latest/) |
+| ------------------------------------------------------------ | ------------------------------------------------------------ |
+| It is a framework written in C++ and also has official set of *Python* bindings. <br /><br />Warning: When looking up definition of PyQt's classes and functions in PyCharm, what we see is only the declaration but not the complete definition with the following comment "# real signature unknown; restored from __doc__". Therefore often Qt's API documentation in C++ needs to be looked up. Also basic C++ knowledge is needed to be able to work efficiently with Qt.<br /><br />Reason: Python modules implemented in C++ do not necessarily contain any information for method signatures; moreover, the signature parsing that is available through the C API of Python is more flexible than what can be expressed in Python itself. Therefore, there is no way for PyCharm to retrieve this information. | PySimpleGUI is a Python package and is not compatible with C++ |
+| Has got a forms designer [Qt Designer](https://doc.qt.io/qt-5/qtdesigner-manual.html) to automate GUI building process | No forms designer                                            |
+| More widely used (searching Qt Designer in stack-overflow returns 5322 results) | Less widely used (searching PySimpleGUI in stack-overflow returns 835 results) |
+| Very powerful and suitable for very large-scale applications (ex [ParaView ](https://www.paraview.org/)from Kitware Inc.).<br />Note: since it is huge framework it has a steep learning curve | Powerful and very easy to learn but is not suitable for making very large scale applications |
+
+
+
 # Installing PyQt5
 
 https://pypi.org/project/pyqt5-tools/
