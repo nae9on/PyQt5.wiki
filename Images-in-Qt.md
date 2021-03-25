@@ -14,21 +14,27 @@ Other links: [QPainter](https://doc.qt.io/qt-5/qpainter.html) [QLabel](https://d
 
 Terminology:
 
-1. Depth of a `QImage` is = bits per pixel (bpp)
-2. `uchar* QImage::bits()`
+1. Depth of a `QImage` is = bits per pixel (`bpp`)
+2. `uchar* QImage::bits()` i.e. `dtype('uint8') `
 
 
 
-Useful funtions:
+Useful functions:
 
 1. `QtGui.QPixmap.fromImage` - converts from `QImage` to `QPixmap`
 2. `QtGui.QPixmap.fromImage` - converts from `` 
 
-Imported colored images:
 
-QImage::Format_RGB32 (format value = 4, [see]( https://doc.qt.io/qt-5/qimage.html#Format-enum)), depth = 32, size = PyQt5.QtCore.QSize(800, 410), size in bytes = 1312000 
 
-Imported grayscale images (the image is **NOT** stored as a single channel but as RGB with only gray colors):
+Examples of images read as `QImage`:
 
-QImage::Format_RGB32 (format value = 4, [see]( https://doc.qt.io/qt-5/qimage.html#Format-enum)), depth = 32, size = PyQt5.QtCore.QSize(800, 410), size in bytes = 1312000
-
+| `QImage` property                                        | `cv::IMREAD_GRAYSCALE`                                       | `cv::IMREAD_COLOR`                                           |
+| -------------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| `OpenCV` properties                                      | `rows = 410, cols = 800, channels = 1 depth = 0 (CV_8U - 8-bit unsigned integers)` | `rows = 410, cols = 800, channels = 3 depth = 0 (CV_8U - 8-bit unsigned integers)` |
+| `width`                                                  | 800                                                          | 800                                                          |
+| `height`                                                 | 410                                                          | 410                                                          |
+| `depth`                                                  | 8                                                            | 32 ([QRgb](https://doc.qt.io/qt-5/qcolor.html#QRgb-typedef) 3 RGB channels and 1 alpha channel) |
+| `size in bytes`                                          | 328000                                                       | 1312000                                                      |
+| [format](https://doc.qt.io/qt-5/qimage.html#Format-enum) | 24                                                           | 4                                                            |
+| `bytesPerLine`                                           | 800                                                          | 3200                                                         |
+| `colorCount`                                             | 0                                                            | 0                                                            |
