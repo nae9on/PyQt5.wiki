@@ -5,6 +5,7 @@ It is a software design pattern commonly used for developing  GUI's and web appl
 References
 
 1. [Wikipedia](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller)
+2. [Qt Model/View Programming](https://doc.qt.io/qt-5/model-view-programming.html)
 
 ## MVC pattern diagram
 
